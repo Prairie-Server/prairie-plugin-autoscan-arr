@@ -1,6 +1,6 @@
 {
   "plugin_id": "prairie.autoscan.arr",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "checksum": "__CHECKSUM__",
   "prairie_api_version": "v1",
   "presentation": {
